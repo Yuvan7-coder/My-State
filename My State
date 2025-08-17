@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Manipur</title>  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  /* Style the header */
+  header {
+    background-color: #7ab745;
+    padding: 30px;
+    text-align: center;
+    font-size: 35px;
+    color: rgb(255, 255, 255);
+  }
+
+  /* Create two columns/boxes that floats next to each other */
+  nav {
+    float: left;
+    width: 30%;
+    height: 2040px;
+    /* only for demonstration, should be removed */
+    background: #a4e66b;
+    padding: 20px;
+  }
+
+  /* Style the list inside the menu */
+  nav ul {
+    list-style-type: none;
+    padding: 0;
+  }
+
+  article {
+    float: right;
+    padding: 20px;
+    width: 70%;
+    background-color: #75cfdb;
+    height: px;
+    /* only for demonstration, should be removed */
+  }
+
+  /* Clear floats after the columns */
+  section::after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+
+  /* Style the footer */
+  footer {
+    background-color: #be9999;
+    font-style: Blackadder ITC;
+    padding: 10px;
+    text-align: left;
+    color: rgb(0, 0, 0);
+  }
+
+  /* Responsive layout - makes the two columns/boxes stack on top of each other instead of next to each other, on small screens */
+  @media (max-width: 600px) {
+
+    nav,
+    article {
+      width: 100%;
+      height: auto;
+    }
+  }
+</style>
+</head>
+<body> 
+  <header>
+    <h2>MANIPUR</h2>
+  </header>
+  
+  <section>
+    <nav>
+      <ul>
+        <b><li><a href="https://en.wikipedia.org/wiki/Manipur">Manipur</a></li></b>
+        <b><li><a href="https://en.wikipedia.org/wiki/Imphal">Imphal</a></li></b>
+      <b><li><a href="https://en.wikipedia.org/wiki/Moirang">Moirang</a></li></b>
+      </ul>
+    </nav>
+  
+    <article>
+      <b><u><h1>Manipur</h1></u></b>
+      <p>Tucked away in the northeastern corner of India lies a land of enchantment, Manipur. This hidden gem is a captivating
+      blend of nature's bounty, rich artistic traditions, vibrant festivals, and delectable cuisine. As you embark on your
+      journey to this lesser-explored state, be prepared to be spellbound by its offerings. The state is surrounded by lush
+      green hills and mountains, making it a visual delight for nature lovers.</p>
+      <p>The Loktak Lake, the largest freshwater lake in Northeast India, is a unique part of Manipur.</p> <img src="https://i.pinimg.com/1200x/25/64/c5/2564c5f1d30a2b4edbda6f29d13e8b1d.jpg" alt="image of SANGAI" ,
+    height="400" , width="400">
+      <p>The lake is home to the
+      endangered Sangai deer, found only in this region, and is also known for its floating islands, which are an amazing
+      sight to behold. Manipur's culture is diverse and colourful, with a rich blend of traditions and customs. Stepping into
+      Manipur is like entering a time capsule. It's a place where age-old traditions coexist harmoniously with modernity. The
+      state's rich cultural heritage is evident in its festivals, art forms, and the warm hospitality of its people.</p>
+  
+   
+     <b><u><h1>Imphal</h1></u></b>
+      <img src="https://i.pinimg.com/1200x/0d/f8/6f/0df86f501e57d43089899ce1bb97de4d.jpg" alt="image of Manipur lake" ,
+        height="200" , width="400">
+        <span> <B>THIS IS AN IMAGE OF KANGLA FORT</B></span>
+        <p>Imphal is the capital of Manipur, a state in northeastern India. On the Imphal River, Kangla Fort was once the seat of
+      local rulers, and now houses relics. On the south side of the centuries-old Polo Ground, Manipur State Museum has
+      displays including tribal artifacts and a large royal boat. Next to the former Royal Palace, Shri Shri Govindaji Temple
+      has twin domes, a large hall and shrines to Hindu gods.
+      <p>Population: 3.9 lakhs (2024)</p>
+      Elevation: 786 m</p>
+
+<u><H1>Moirang</H1></u>
+      <P>Moirang is located 45 kms away from Imphal city on Tiddim Road. The ancient temple of the pre-Hindu deity, Lord
+Thangjing stands there. Every May, men and women in bright traditional costumes sing and dance in honour of the lord
+there in an eventful festival called Moirang Lai Haraoba. It was from the village of Moirang that the graceful, Khamba
+Thoibi dance originated. It was also at Moirang that flag of the Indian National Army was first hoisted on Indian soil
+on April 14, 1944. There is an INA Museum exhibiting letters, photographs, badges of ranks and other articles associated
+with INA. A bronze statue of Netaji in uniform stands proud in the lawn.</P>    <img src="https://i.pinimg.com/1200x/b9/49/73/b94973fd8ee032a8eb77ee7b6434a32f.jpg" alt="image of Manipur lake", height="300", width="400">
+  </section>
+<footer>
+  EMAIL: yuvanlizz24@gmail.com<p></p>
+  CONTACT: +91 9862132218<p></p>
+  INSTAGRAM: @yuvan_lizz
+</footer>
+<aside>
+  This website was made by Yuvan
+  </aside>
+</body> 
+</html>
